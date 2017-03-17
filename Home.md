@@ -15,5 +15,5 @@ And More
 * 如何通过govendor更新或下载相关的依赖？
    1. cd vendor
    2. 使用govendor list命令查看当前已下载的依赖包
-   3.选择其中的某个依赖进行更新，譬如：govendor update "github.com/BurntSushi/toml"（下载时改为fetch）
-   4.通过govendor --help可查看相关命令的使用
+   3. 选择其中的某个依赖进行更新，譬如：govendor update "github.com/BurntSushi/toml"（下载时改为fetch）
+   4. 通过govendor --help可查看相关命令的使用
