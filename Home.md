@@ -6,8 +6,8 @@ web-service版本1.0.0版本相关特性
 
 User Guide
 * 更改web-service.toml文件中的数据库配置（假定go相关环境已创建）
-* 执行go build命令
-* 执行go run main.go -conf /xxx/web-service/web-service.toml 配置文件的绝对路径
+* 执行go build命令:go build
+* 执行运行命令:go run main.go -conf /xxx/web-service/web-service.toml 配置文件的绝对路径
   -conf 后跟的文件路径为当前
 * 打开浏览器，访问localhost:9090 (或者执行命令：curl -i localhost:9090)
 
